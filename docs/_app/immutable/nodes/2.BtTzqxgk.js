@@ -1,0 +1,1 @@
+import{_ as e,h as t}from"../chunks/gpQ4807P.js";import"../chunks/DXLwiZ0H.js";import"../chunks/C9LkGVjn.js";var n=e(`<a href="/spel" class="svelte-1uha8ag">Gå till spel</a>`);function r(e){t(e,n())}export{r as component};
